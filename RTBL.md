@@ -1,6 +1,6 @@
 RTBL is a chunk found in a DZS file. It defines what rooms are loaded into memory along with the one Link is currently in. This is used in dungeons to allow movement between rooms without loading screens.
 
-This chunk is made up of three parts - offsets, entry definitions, and entries.
+This chunk is made up of three parts - offsets, entry definitions, and entries.  The number of each of these is the same as the chunkCount specified in RTBL's chunk header entry.
 
 Offsets are simply that - 4 bytes that give the offset of an entry definition within the DZS file. Note that the offset is from the start of the file itself, NOT from the start of the RTBL chunk.
 
@@ -9,6 +9,8 @@ Entry definitions are a bit more complex. They are set up like this:
 +0x00 int8 entrySize;<br>
 +0x01 int8 unknown1;<br>
 +0x04 int entryOffset;<br>
+
+In situations where there is only one room in the worldspace, entrySize will be 1, to show that there are no other rooms to be loaded. However, if there *are* other rooms to be loaded, entrySize will vary depending on how many rooms will be put into memory.
 
 An example would be:
 
