@@ -54,7 +54,7 @@ Pale contains misc. RGB data for worldspaces. The fields for one entry are defin
 0x26 int8 oceanFadeIntoBValue;<br>
 
 
-Virt contains color data for the skybox.
+Virt contains color data for the skybox. One entry consists of:
 
 0x10 int8 horizonCloudRValue;<br>
 0x11 int8 horizonCloudGValue;<br>
