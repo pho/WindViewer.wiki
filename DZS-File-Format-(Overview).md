@@ -10,10 +10,10 @@ ChunkHeader - (0xC/12 Bytes in Length)
 * 0x8: Offset (From start of File) (UInt32)
 
 Known List of Chunks:
-* 2DMA - Onscreen Mini-Map?
+* 2DMA - ? Onscreen Mini-Map
 * ACTR - Actor Info (pos/rot/etc.)
 * AROB - Unknown. Identical in layout to RARO
-* CAMR - ? Camera related info
+* CAMR - Identical to RCAM
 * Colo - Part of Environment Lighting
 * DMAP - ???
 * EnvR - Part of Environment Lighting
@@ -29,7 +29,7 @@ Known List of Chunks:
 * PLYR - Player Spawn Points
 * Pale - Part of Environment Lighting
 * PPNT - ???
-* RARO - ??? - Identical in structure to AROB
+* RARO - Camera Reference Point for Event_List.dat - Identical in structure to AROB
 * RCAM - Sets camera behavior
 * RPAT - ???
 * RPPN - Path waypoints
@@ -91,9 +91,9 @@ Event Format - (0x18/24 Bytes in Length)
 * 0x15: Unknown (3 bytes) - Padding? Often 0xFFFFFF
 
 ###RARO and AROB###
-These two chunks share identical layouts.
+These two chunks share identical layouts. They seem to call identical functions within Windwaker's executable. They look to be identical other than in name.
 
-Usage: RARO is apparently used by the Event_List.dat as a Camera Reference Point.
+Usage: RARO is apparently used by the Event_List.dat as a Camera Reference Point. Camera moves to the position specified for events.
 
 Event Format - (0x14/20 Bytes in Length)
 * 0x0: Pos X (float)
@@ -169,3 +169,13 @@ Theoretically related to the Minimap. Some Stages have entries which are all zer
 * 0x0: Unknown (0x4 Bytes) 
 * 0x4: Unknown (0x8 Bytes?)
 * 0xC: Unknown (0x4 Bytes)
+
+##RCAM & CAMR##
+Seems to correspond to camera behavior. ASCII name of behaviors match up with strings inside the executable. Both RCAM and CAMR have identical layouts and call the same code within the executable.
+
+RCam Format - (0x14/20 Bytes in Length)
+* 0x0: CameraType (ASCII String) (0x10/16 Bytes)
+* 0x16: Null Terminator (4 bytes, pattern: 00 FF FF FF)
+
+Possible CameraType Values (Untested):
+Field, Dungeon, Plain, DungeonDown, DungeonUp, DungeonCorner, Jump, DungeonWide, Room, FieldCushion, OverLook, Corridor, Subject, DungeonPassage, Cliff, Cliff2, MajTower, Boss01, Boss02, Gamoss, MiniIsland, Amoss, Cafe, P_Ganon1, P_Ganon2, WindBoss, P_Ganon3, G_BedRoom, G_Roof, G_BedRoom2, Boss04, WindHall, BigBird, DStairs.
