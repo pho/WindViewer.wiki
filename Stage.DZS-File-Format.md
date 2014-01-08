@@ -10,6 +10,16 @@ ChunkHeader - (0xC/12 Bytes in Length)
 * 0x8: Offset (From start of File) (UInt32)
 
 # Chunk Formats
+###STAG
+Room Properties
+Stage Format - (0x14/20 Bytes in Length)
+* 0x0: Unknown (0x9/9 Bytes in Length) - Always "3F 80 00 00 48 1C 40 00 00"
+* 0x9: Key Counter Display (Short)
+* 0xB: Unknown (Short)
+* 0xD: Weapon Usage (Short)
+* 0xF: Unknown (0x5/5 Bytes in Length)
+
+
 ###ACTR
 Actor Format - (0x20/32 Bytes in Length)
 * 0x0: Tag - ASCII (8 bytes) 
