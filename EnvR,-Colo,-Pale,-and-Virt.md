@@ -1,4 +1,4 @@
-EnvR is the first node on a tree determining the lighting situation of a worldspace. One entry accounts for two such situations. It seems to go like this:
+EnvR is the first node on a tree determining the lighting situation of a worldspace. These settings are global, which means that they apply to all the rooms within a worldspace. One entry accounts for two such situations. It seems to go like this:
 
 0x00 int8 firstClearColoIndex; //Index of the Colo entry to use for clear weather<br>
 0x01 int8 firstRainingColoIndex; //Index of the Colo entry to use for rainy weather<br>
