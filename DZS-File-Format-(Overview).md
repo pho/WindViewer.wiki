@@ -46,6 +46,7 @@ Known List of Chunks:
 # Chunk Formats
 ###STAG
 Room Properties
+
 Stage Format - (0x14/20 Bytes in Length)
 * 0x0: Unknown (0x9/9 Bytes in Length) - Always "3F 80 00 00 48 1C 40 00 00"
 * 0x9: Key Counter Display (Short)
@@ -63,7 +64,6 @@ Exit List - (0xC/12 Bytes in Length)
 * 0x9: Room Number (in hex?) (byte)
 * 0xA: Exit Type (door, upwards teleport, etc.)
 * 0xB: Padding? 0xFF
-
 
 ###ACTR
 Actor Format - (0x20/32 Bytes in Length)
@@ -115,3 +115,48 @@ Light Format - (0x1C/28 Bytes in Length (assumed))
 * 0x19: G (byte)
 * 0x1A: B (byte)
 * 0x1B: Unknown (byte) - Presumably padding, 0x00.
+
+###MULT###
+This is used by the Stage to translate rooms. Only used on two maps in the game that I'm aware of.
+
+Mult Format - (0xC/12 Bytes in Length)
+* 0x0: Translation X (float)
+* 0x4: Translation Z (float)
+* 0x8: Rotation on Y axis (short)
+* 0xA: Room number (byte)
+* 0xB: Unknown (byte)
+
+
+###RPPN###
+Some form of waypoints for pathing.
+
+Rppn Format - (0x10/16 Bytes in Length)
+* 0x0: Unknown (4 bytes in length)
+* 0x4: Pos X (float)
+* 0x8: Pos Y (float)
+* 0xC: Pos Z (float) 
+
+###SHIP###
+Spawn points for the King of Red Lions
+
+Ship Format - (0x10/16 bytes in Length)
+* 0x0: Pos X (float)
+* 0x4: Pos Y (float)
+* 0x8: Pos Z (float)
+* 0xC: Unknown
+
+###EnvR, Colo, Pale, Virt###
+All of these chunks have to do with environmental lighting. They have their own Wiki articles [here](https://github.com/pho/WindViewer/wiki/DZS-Format:-EnvR,-Colo,-Pale,-and-Virt-Chunks-(Elaborated) which I am too lazy to reformat into this list.
+
+###TRES###
+Treasure! Well, treasure chests. That's basically the same thing right?
+
+Tres Format - (1C/28 Bytes in Length)
+* 0x0: Name in ASCII. Usually "takara". (0x8 bytes + null terminator = 0x9 total)
+* 0x9: Chest Type (big key, common wooden, etc.) - (Short)
+* 0xB: X Pos (float)
+* 0xF: Y Pos (float)
+* 0x13: Z Pos (float) 
+* 0x17: Unknown (short)
+* 0x19: Rotation on Y Axis (short)
+* 0x1B: Chest Contents (Rupees, Hookshot, etc.) (Byte)
