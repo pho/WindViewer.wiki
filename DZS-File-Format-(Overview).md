@@ -170,6 +170,12 @@ Theoretically related to the Minimap. Some Stages have entries which are all zer
 * 0x4: Unknown (0x8 Bytes?)
 * 0xC: Unknown (0x4 Bytes)
 
+###MEMA###
+Unknown
+
+MEMA Format - (0x4 bytes length)
+* 0x0: Unknown
+
 ##RCAM & CAMR##
 Seems to correspond to camera behavior. ASCII name of behaviors match up with strings inside the executable. Both RCAM and CAMR have identical layouts and call the same code within the executable.
 
