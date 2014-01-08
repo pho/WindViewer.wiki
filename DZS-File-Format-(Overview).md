@@ -160,3 +160,12 @@ Tres Format - (1C/28 Bytes in Length)
 * 0x17: Unknown (short)
 * 0x19: Rotation on Y Axis (short)
 * 0x1B: Chest Contents (Rupees, Hookshot, etc.) (Byte)
+
+
+###2DMA###
+Theoretically related to the Minimap. Some Stages have entries which are all zeros. Looks like a lot of single-byte values. Thoughts: Maybe its minimap offset/rotation? Doesn't seem to be tied to #rooms. M_NewD2_Stage has two entries, others tested (Kaze_Stage, Orich_Stage) have one. Maybe it's related to Tingle Tuner and the gameboy? Maybe it's related to the in-game sea-chart map and not the minimap? Either way, looks like you can shove it full of zeros and the game likes that so...
+
+2DMa Format - (0x10/16 Bytes in Length)
+* 0x0: Unknown (0x4 Bytes) 
+* 0x4: Unknown (0x8 Bytes?)
+* 0xC: Unknown (0x4 Bytes)
