@@ -176,6 +176,14 @@ Unknown
 MEMA Format - (0x4 bytes length)
 * 0x0: Unknown
 
+###MECO###
+Unknown
+
+MECO Format - (0x2 bytes in Length)
+* 0x0: Index (?) Ordered from 00 to Num-of-entries
+* 0x1: ???
+
+
 ##RCAM & CAMR##
 Seems to correspond to camera behavior. ASCII name of behaviors match up with strings inside the executable. Both RCAM and CAMR have identical layouts and call the same code within the executable.
 
