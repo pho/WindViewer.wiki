@@ -23,3 +23,15 @@ Actor Format - (0x20/32 Bytes in Length)
 * 0x1E: Unknown (Short) - Seems to be Padding, 0xFFFF
 
 PLYR Chunks and TRES (Treasure) Chunks appear to be similar. 
+
+###EVNT
+Event Format - (0x18/24 Bytes in Length)
+* 0x0: Unknown (byte) - Mostly 0xFF
+* 0x1: Event Name (see /stage/dat/event_list.dat) (0xF/15 Bytes long)
+* 0x10: Unknown (byte)
+* 0x11: Unknown (byte)
+* 0x12: Unknown (byte)
+* 0x13: Unknown (byte)
+* 0x14: Room Number (byte) - Matches in file names, (ie: Room44.arc) - not always set
+* 0x15: Unknown (3 bytes) - Padding? Often 0xFFFFFF
+
