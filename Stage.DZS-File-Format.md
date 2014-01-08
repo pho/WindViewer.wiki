@@ -9,6 +9,40 @@ ChunkHeader - (0xC/12 Bytes in Length)
 * 0x4: ElementCount (UInt32)
 * 0x8: Offset (From start of File) (UInt32)
 
+Known List of Formats:
+* 2DMA - Onscreen Mini-Map?
+* ACTR - Actor Info (pos/rot/etc.)
+* AROB - Unknown. Identical in layout to RARO
+* CAMR - ? Camera related info
+* Colo - Part of Environment Lighting
+* DMAP - ???
+* EnvR - Part of Environment Lighting
+* Evnt - Room Events
+* FILI - ???
+* FLOR - Related to Multi-Floor dungeons
+* LGHT - Interior Lightsource
+* LBNK - Padding?
+* MECO - ???
+* MEMA - ???
+* MULT - Room model X/Z translation
+* PATH - ???
+* PLYR - Player Spawn Points
+* Pale - Part of Environment Lighting
+* PPNT - ???
+* RARO - ??? - Identical in structure to AROB
+* RCAM - Sets camera behavior
+* RPAT - ???
+* RPPN - Path waypoints
+* RTBL - Room Table? Matches up with rooms, unknown.
+* SCLS - Exit List 
+* SCOB - Environmental Actors (ie: Light)
+* SHIP - King of Red Lions spawn points.
+* SOND - ??? (Presumed ambient sound info?)
+* STAG - Room Properties
+* TGDR - Doors
+* TRES - Treasure Chests
+* Virt - Part of Environment Lighting
+
 # Chunk Formats
 ###STAG
 Room Properties
@@ -19,10 +53,21 @@ Stage Format - (0x14/20 Bytes in Length)
 * 0xD: Weapon Usage (Short)
 * 0xF: Unknown (0x5/5 Bytes in Length)
 
+###RTBL
+Unfinished. See [the RTBL Wiki Entry for the most up to date information.](https://github.com/pho/WindViewer/wiki/RTBL)
+
+###SCLS
+Exit List - (0xC/12 Bytes in Length)
+* 0x0: Folder of Destination Map in ASCII (0x8/8 bytes) (ie: "kaze")
+* 0x8: Spawn Point # (byte)
+* 0x9: Room Number (in hex?) (byte)
+* 0xA: Exit Type (door, upwards teleport, etc.)
+* 0xB: Padding? 0xFF
+
 
 ###ACTR
 Actor Format - (0x20/32 Bytes in Length)
-* 0x0: Tag - ASCII (8 bytes) 
+* 0x0: Tag - ASCII (0x8/8 bytes) 
 * 0x8: Parameters (UInt32)
 * 0xC: X Pos (Float)
 * 0x10: Y Pos (Float)
