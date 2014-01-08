@@ -1,3 +1,13 @@
 Welcome to the WindViewer wiki!
 
 There's not much here yet (we're too busy changing bytes to write stuff!) but head on over to the Pages tab (until we get a better index) to see what we have written down.
+
+What we've got here now:
+####DZS File Format
+* [Chunk Overview / Basic Mapping of some chunks](https://github.com/pho/WindViewer/wiki/DZS-File-Format)
+* [Extended information on the EnvR, Colo, Pale and Virt chunks](https://github.com/pho/WindViewer/wiki/DZS-Format:-EnvR,-Colo,-Pale,-and-Virt-Chunks-(Elaborated))
+* [WIP Information on RTBL Chunk](https://github.com/pho/WindViewer/wiki/RTBL)
+
+
+##What can you do to help?
+Grab a file format and figure out what any bit of it does! Or merge information in from other sources on the web (ie: Zelda GCN Wiki, The Cutting Room Floor, The-GCN, etc!)
