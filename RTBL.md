@@ -6,9 +6,9 @@ Offsets are simply that - 4 bytes that give the offset of an entry definition wi
 
 Entry definitions are a bit more complex. They are set up like this:
 
-    0x00 int8 entrySize;
-    0x01 int8 unknown1;
-    0x04 int entryOffset;
+    +0x00 int8 entrySize;
+    +0x01 int8 unknown1;
+    +0x04 int entryOffset;
 
 In situations where there is only one room in the worldspace, entrySize will be 1, to show that there are no other rooms to be loaded. However, if there *are* other rooms to be loaded, entrySize will vary depending on how many rooms will be put into memory.
 
