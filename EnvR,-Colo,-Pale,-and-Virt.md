@@ -11,7 +11,7 @@ EnvR is the first node on a tree determining the lighting situation of a worldsp
 0x07 int8 secondUnknown2ColoIndex;<br>
 
 
-Colo. This branches lighting based on the time of day.
+Colo. This branches lighting based on the time of day. Each entry is made up of these fields:
 
 0x00 int8 dawnPaleIndex; //Index of Pale entry to use for dawn<br>
 0x01 int8 morningPaleIndex; //Index of Pale entry to use for morning<br>
