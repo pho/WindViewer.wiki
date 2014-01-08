@@ -1,24 +1,24 @@
 EnvR is the first node on a tree determining the lighting situation of a worldspace. One entry seems to account for two such situations - perhaps day and night. It seems to go like this:
 
-0x00 int8 firstClearColoIndex;<br>
-0x01 int8 firstRainingColoIndex;<br>
-0x02 int8 firstSnowingColoIndex;<br>
-0x03 int8 firstUnknown2ColoIndex;<br>
+0x00 int8 firstClearColoIndex; //Index of the Colo entry to use for clear weather<br>
+0x01 int8 firstRainingColoIndex; //Index of the Colo entry to use for rainy weather<br>
+0x02 int8 firstSnowingColoIndex; //Index of the Colo entry to use for snowy weather (This is just a               guess)<br>
+0x03 int8 firstUnknown2ColoIndex; //Index of the Colo entry to use for an unknown condition<br>
 
-0x04 int8 secondOrEventClearColoIndex;<br>
-0x05 int8 secondOrEventRainingColoIndex;<br>
-0x06 int8 secondOrEventSnowingColoIndex;<br>
-0x07 int8 secondOrEventUnknown2ColoIndex;<br>
+0x04 int8 secondClearColoIndex;<br>
+0x05 int8 secondRainingColoIndex;<br>
+0x06 int8 secondSnowingColoIndex;<br>
+0x07 int8 secondUnknown2ColoIndex;<br>
 
 
 Colo. This branches lighting based on the time of day.
 
-0x00 int8 dawnPaleIndex;<br>
-0x01 int8 morningPaleIndex;<br>
-0x02 int8 noonPaleIndex;<br>
-0x03 int8 afternoonPaleIndex;<br>
-0x04 int8 duskPaleIndex;<br>
-0x05 int8 nightPaleIndex;<br>
+0x00 int8 dawnPaleIndex; //Index of Pale entry to use for dawn<br>
+0x01 int8 morningPaleIndex; //Index of Pale entry to use for morning<br>
+0x02 int8 noonPaleIndex; //Index of Pale entry to use for noon<br>
+0x03 int8 afternoonPaleIndex; //Index of Pale entry to use for the evening<br>
+0x04 int8 duskPaleIndex; //Index of Pale entry to use for dusk<br>
+0x05 int8 nightPaleIndex; //Index of Pale entry to use for night<br>
 
 
 Pale contains misc. RGB data for worldspaces. The fields are defined as follows:
