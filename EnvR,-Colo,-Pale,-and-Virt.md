@@ -78,3 +78,5 @@ Virt contains color data for the skybox. One entry consists of:
 0x1F int8 skyFadeToGValue; //Color to fade to from centerSky<br>
 0x20 int8 skyFadeToBValue;<br>
 
+Theorized Editor Mockup:
+![Yay](http://i.imgur.com/Yf1o55N.png)
