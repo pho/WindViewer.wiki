@@ -5,7 +5,7 @@ There's not much here yet (we're too busy changing bytes to write stuff!) but he
 What we've got here now:
 ####DZS File Format
 * [Chunk Overview / Basic Mapping of some chunks](https://github.com/pho/WindViewer/wiki/DZS-File-Format-%28Overview%29)
-* [Extended information on the EnvR, Colo, Pale and Virt chunks](https://github.com/pho/WindViewer/wiki/DZS-Format:-EnvR,-Colo,-Pale,-and-Virt-Chunks-(Elaborated))
+* [Extended information on the EnvR, Colo, Pale and Virt chunks](https://github.com/pho/WindViewer/wiki/DZS-Format:-EnvR,-Colo,-Pale,-and-Virt-Chunks-(Elaborated\))
 * [WIP Information on RTBL Chunk](https://github.com/pho/WindViewer/wiki/RTBL)
 
 
