@@ -9,7 +9,7 @@ ChunkHeader - (0xC/12 Bytes in Length)
 * 0x4: ElementCount (UInt32)
 * 0x8: Offset (From start of File) (UInt32)
 
-Known List of Formats:
+Known List of Chunks:
 * 2DMA - Onscreen Mini-Map?
 * ACTR - Actor Info (pos/rot/etc.)
 * AROB - Unknown. Identical in layout to RARO
@@ -90,3 +90,28 @@ Event Format - (0x18/24 Bytes in Length)
 * 0x14: Room Number (byte) - Matches in file names, (ie: Room44.arc) - not always set
 * 0x15: Unknown (3 bytes) - Padding? Often 0xFFFFFF
 
+###RARO and AROB###
+These two chunks share identical layouts.
+
+Usage: RARO is apparently used by the Event_List.dat as a Camera Reference Point.
+
+Event Format - (0x14/20 Bytes in Length)
+* 0x0: Pos X (float)
+* 0x4: Pos Y (float)
+* 0x8: Poz Z (float)
+* 0xC: Unknown (0x8/8 bytes) - Always "00 00 80 00 00 00 FF FF";
+
+###LGHT###
+This chunk appears to be indoor lighting (to affect shading on character model). Chunk length is assumed due to not enough test cases to be entirely assured. 95% likelyhood this is correct.
+
+Light Format - (0x1C/28 Bytes in Length (assumed))
+* 0x0: Pos X (float)
+* 0x4: Pos Y (float)
+* 0x8: Poz Z (float)
+* 0xC: Scale/Intensity (float)
+* 0x10: Scale/Intensity (float)
+* 0x14: Scale/Intensity (float)
+* 0x18: R (byte)
+* 0x19: G (byte)
+* 0x1A: B (byte)
+* 0x1B: Unknown (byte) - Presumably padding, 0x00.
