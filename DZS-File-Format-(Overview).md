@@ -22,8 +22,8 @@ Known List of Chunks:
 * FLOR - Related to Multi-Floor dungeons
 * LGHT - Interior Lightsource
 * LBNK - Padding?
-* MECO - ???
-* MEMA - ???
+* MECO - MEmoryCOnfig
+* MEMA - MEmoryMAp
 * MULT - Room model X/Z translation
 * PATH - ???
 * PLYR - Player Spawn Points
@@ -171,13 +171,13 @@ Theoretically related to the Minimap. Some Stages have entries which are all zer
 * 0xC: Unknown (0x4 Bytes)
 
 ###MEMA###
-Unknown
+Unknown. May be related to the function: "GetMemoryMap"
 
 MEMA Format - (0x4 bytes length)
 * 0x0: Unknown
 
 ###MECO###
-Unknown
+Unknown. May be related to the function: "GetMemoryConfig"
 
 MECO Format - (0x2 bytes in Length)
 * 0x0: Index (?) Ordered from 00 to Num-of-entries
