@@ -47,6 +47,10 @@ Pale contains misc. RGB data for worldspaces. The fields for one entry are defin
     0x19 int8 doorwayColorGValue;
     0x1A int8 doorwayColorBValue;
 
+    0x1E int8 fogRValue;
+    0x1F int8 fogGValue;
+    0x20 int8 fogBValue;
+
     0x21 int8 virtIndex; //Index of Virt entry to use for skybox colors
 
     0x24 int8 oceanFadeIntoRValue;
