@@ -47,7 +47,13 @@ Pale, with a length of 0x2C, contains misc. RGB data for worldspaces. The fields
     0x10 int8 oceanGValue;
     0x11 int8 oceanBvalue;
 
-    
+    0x12 int8 unknownWhite1RValue;
+    0x13 int8 unknownWhite1GValue; //Typically this is pure white or just off of it
+    0x14 int8 unknownWhite1BValue;
+
+    0x15 int8 unknownWhite2RValue;
+    0x16 int8 unknownWhite2GValue; //Ditto here
+    0x17 int8 unknownWhite2BValue;
 
     0x18 int8 doorwayColorRValue;
     0x19 int8 doorwayColorGValue;
@@ -58,6 +64,9 @@ Pale, with a length of 0x2C, contains misc. RGB data for worldspaces. The fields
     0x20 int8 fogBValue;
 
     0x21 int8 virtIndex; //Index of Virt entry to use for skybox colors
+
+    0x22 int8 padding;
+    0x23 int8 padding;
 
     0x24 int8 oceanFadeIntoRValue;
     0x25 int8 oceanFadeIntoGValue;
