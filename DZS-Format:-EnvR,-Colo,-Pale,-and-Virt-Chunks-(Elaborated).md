@@ -57,6 +57,9 @@ Pale, with a length of 0x2C, contains misc. RGB data for worldspaces. The fields
     0x25 int8 oceanFadeIntoGValue;
     0x26 int8 oceanFadeIntoBValue;
 
+    0x28 int8 shoreFadeIntoRValue;
+    0x29 int8 shoreFadeIntoGValue;
+    0x2A int8 shoreFadeIntoBValue;
 
 Virt contains color data for the skybox. One entry consists of:
 
