@@ -21,7 +21,7 @@ Colo. This branches lighting based on the time of day. Each entry is made up of 
     0x05 int8 nightPaleIndex; //Index of Pale entry to use for night
 
 
-Pale contains misc. RGB data for worldspaces. The fields for one entry are defined as follows:
+Pale, with a length of 0x2C, contains misc. RGB data for worldspaces. The fields for one entry are defined as follows:
 
     0x00 int8 actAmbientRValue;
     0x01 int8 actAmbientGValue;
