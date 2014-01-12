@@ -31,6 +31,10 @@ Pale, with a length of 0x2C, contains misc. RGB data for worldspaces. The fields
     0x04 int8 shadowGValue;
     0x05 int8 shadowBValue;
 
+    0x06 int8 fillLightRValue;
+    0x07 int8 fillLightGValue;
+    0x08 int8 fillLightBValue;
+
     0x09 int8 roomAmbientRValue;
     0x0A int8 roomAmbientGValue;
     0x0B int8 roomAmbientBValue;
@@ -42,6 +46,8 @@ Pale, with a length of 0x2C, contains misc. RGB data for worldspaces. The fields
     0x0F int8 oceanRValue;
     0x10 int8 oceanGValue;
     0x11 int8 oceanBvalue;
+
+    
 
     0x18 int8 doorwayColorRValue;
     0x19 int8 doorwayColorGValue;
@@ -56,22 +62,24 @@ Pale, with a length of 0x2C, contains misc. RGB data for worldspaces. The fields
     0x24 int8 oceanFadeIntoRValue;
     0x25 int8 oceanFadeIntoGValue;
     0x26 int8 oceanFadeIntoBValue;
+    0x27 int8 oceanFadeIntoUnknown; //Alpha?
 
     0x28 int8 shoreFadeIntoRValue;
     0x29 int8 shoreFadeIntoGValue;
     0x2A int8 shoreFadeIntoBValue;
+    0x2B int8 shoreFadeIntoUnknown; //Alpha?
 
 Virt contains color data for the skybox. One entry consists of:
 
     0x10 int8 horizonCloudRValue;
     0x11 int8 horizonCloudGValue;
     0x12 int8 horizonCloudBValue;
-    0x13 int8 unknown1;
+    0x13 int8 horizonCloudUnknown; //Alpha?
 
     0x14 int8 centerCloudRValue;
     0x15 int8 centerCloudGValue;
     0x16 int8 centerCloudBValue;
-    0x17 int8 unknown2;
+    0x17 int8 centerCloudUnknown; //Alpha?
 
     0x18 int8 centerSkyRValue;
     0x19 int8 centerSkyGValue;
@@ -85,6 +93,9 @@ Virt contains color data for the skybox. One entry consists of:
     0x1F int8 skyFadeToGValue; //Color to fade to from centerSky
     0x20 int8 skyFadeToBValue;
 
+    0x21 int8 padding;
+    0x22 int8 padding; //Entries would be 0x21 bytes long without these. Ick.
+    0x23 int8 padding;
 
 Theorized Editor Mockup:
 
