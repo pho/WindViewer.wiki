@@ -1,7 +1,7 @@
 //This is a dump of Sage of Mirrors and I's experimental work in reading DZB Files. Putting it here until I get time to re-write it properly. Some information is incorrect/oudated. Sorry!
 
 //Fun Fact: DZB probably stands for "Zelda Butsukaru Data", where Butsukaru is Romaji for Bump Into/Collide With.
-`//-------------------------------------------------------------------------
+//-------------------------------------------------------------------------
 // Length:  2 bytes
 //
 //
@@ -292,4 +292,4 @@ inline FaceGroupData_t *dzbHdr_t::FaceGroupData(U32 i)
 inline SurfaceProperty_t *dzbHdr_t::SurfaceProperty(U32 i)
 {
 	return (SurfaceProperty_t *)(((byte *)this) + SurfacePropertyOffset) + i;
-}`
+}
