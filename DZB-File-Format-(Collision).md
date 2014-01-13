@@ -2,7 +2,7 @@
 
 //Fun Fact: DZB probably stands for "Zelda Butsukaru Data", where Butsukaru is Romaji for Bump Into/Collide With.
 
-//Other fun fact, GitHub sucks at Code tags apparently. 
+//Other fun fact, GitHub sucks at Code tags apparently. Here it is on Pastebin, someone else fix it: http://pastebin.com/5wwvURBi
 
 //-------------------------------------------------------------------------
 // Length:  2 bytes
