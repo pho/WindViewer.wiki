@@ -1,6 +1,6 @@
 Welcome to the WindViewer wiki!
 
-[Please read this first so everyone can be on the same page.](https://github.com/pho/WindViewer/wiki/Terms-to-Know)<br>
+[Please read this first so everyone can be on the same page.](https://github.com/pho/WindViewer/wiki/Terms-to-Know) (Common Terms) <br>
 
 There's not much here yet (we're too busy changing bytes to write stuff!) but head on over to the Pages tab (until we get a better index) to see what we have written down.
 
