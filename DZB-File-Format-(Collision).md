@@ -1,6 +1,9 @@
 //This is a dump of Sage of Mirrors and I's experimental work in reading DZB Files. Putting it here until I get time to re-write it properly. Some information is incorrect/oudated. Sorry!
 
 //Fun Fact: DZB probably stands for "Zelda Butsukaru Data", where Butsukaru is Romaji for Bump Into/Collide With.
+
+//Other fun fact, GitHub sucks at Code tags apparently. 
+
 //-------------------------------------------------------------------------
 // Length:  2 bytes
 //
