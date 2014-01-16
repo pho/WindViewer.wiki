@@ -76,5 +76,7 @@ _STAG holds some misc. information about a worldspace_
 * [Collision format]
 (https://github.com/pho/WindViewer/wiki/DZB-File-Format-(Collision))
 
+_**Note:** Three or four links are broken without the ) on the end. The syntax of this wiki ends with ) for links and causes that issue. I've been drinking, so maybe someone will come along in the morning and clean this for me._
+
 ##What can you do to help?
 Grab a file format and figure out what any bit of it does! Or merge information in from other sources on the web (ie: Zelda GCN Wiki, The Cutting Room Floor, The-GCN, etc!)
