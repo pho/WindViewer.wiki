@@ -22,27 +22,27 @@ What we've got here now:
 (https://github.com/pho/WindViewer/wiki/DZR-and-DZS-File-Format-(Overview\) )
 _An overview_
 
-* [DZR,DZS: 2DMA]
+* [2DMA]
 (https://github.com/pho/WindViewer/wiki/DZR-DZS-Format:-2DMA)
 _Responsible for holding the settings for the map display in the bottom left-hand corner of the screen_
 
-* [DZR,DZS: LGHT and LGTV]
+* [LGHT and LGTV]
 (https://github.com/pho/WindViewer/wiki/DZR-DZS-Format:-LGHT-and-LGTV)
 _Used for an interior light source_
 
-* [DZR,DZS: PLYR]
+* [PLYR]
 (https://github.com/pho/WindViewer/wiki/DZR-DZS-Format:-PLYR)
 _A chunk responsible for Link's spawn points_
 
-* [DZR,DZS: RARO and AROB]
+* [RARO and AROB]
 (https://github.com/pho/WindViewer/wiki/DZR-DZS-Format:-RARO-and-AROB)
 _are two chunk names for the same function_
 
-* [DZR,DZS: RPAT and PATH]
+* [RPAT and PATH]
 (https://github.com/pho/WindViewer/wiki/DZR-DZS-Format:-RPAT-and-PATH)
 _are chunks that put RPPN and PPNT entries into groups_
 
-* [DZR,DZS: SCLS]
+* [SCLS]
 (https://github.com/pho/WindViewer/wiki/DZR-DZS-Format:-SCLS-(Updated\))
 _holds the exit data used to switch between worldspaces when prompted_
 
