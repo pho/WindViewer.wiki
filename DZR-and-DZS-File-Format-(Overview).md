@@ -1,5 +1,5 @@
 # Header Format
-The stage.dzs file format is composed of a header and then multiple chunks with differing data. The file header is only 4 bytes long and identifies how many chunks there are. The next section of the file is the chunk headers which have the format as follows: 
+The .dzs and .dzr format is composed of a header and then multiple chunks with differing data. The file header is only 4 bytes long and identifies how many chunks there are. The next section of the file is the chunk headers which have the format as follows: 
 
 FileHeader - (0x4/4 Bytes in Length)
 * 0x0: NumChunks (UInt32)
@@ -10,38 +10,39 @@ ChunkHeader - (0xC/12 Bytes in Length)
 * 0x8: Offset (From start of File) (UInt32)
 
 Known List of Chunks:
-* 2DMA - ? Onscreen Mini-Map
-* ACTR - Actor Info (pos/rot/etc.)
-* AROB - Unknown. Identical in layout to RARO
-* CAMR - Identical to RCAM
+* 2DMA - Onscreen Mini-Map Properties
+* ACTR - Actor Info
+* AROB - Camera waypoint, like RARO
+* CAMR - Sets a camera behavior for certain events and points to a RARO or AROB entry if needed
 * Colo - Part of Environment Lighting
-* DMAP - ???
+* DMAP - Dungeon Map Properties
 * EnvR - Part of Environment Lighting
-* Evnt - Room Events
-* FILI - ???
-* FLOR - Related to Multi-Floor dungeons
+* Evnt - Worldspace Events
+* FILI - Room Properties
+* FLOR - Floor definitions for multi-floor worldspaces
 * LGHT - Interior Lightsource
 * LBNK - Padding?
-* MECO - MEmoryCOnfig
-* MEMA - MEmoryMAp
+* MECO - Assigns rooms to an entry in MEMA
+* MEMA - Gives a room the amount of free memory specified by the entry indexed in MECO
 * MULT - Room model X/Z translation
-* PATH - ???
+* PATH - Waypoint series definition
 * PLYR - Player Spawn Points
 * Pale - Part of Environment Lighting
-* PPNT - ???
+* PPNT - Path Waypoint Coordinates
 * RARO - Camera Reference Point for Event_List.dat - Identical in structure to AROB
 * RCAM - Sets camera behavior
-* RPAT - ???
-* RPPN - Path waypoints
-* RTBL - Room Table? Matches up with rooms, unknown.
+* RPAT - Waypoint Series Definition
+* RPPN - Path Waypoint Coordinates
+* RTBL - Defines what rooms are loaded from the room the player is currently in
 * SCLS - Exit List 
 * SCOB - Environmental Actors (ie: Light)
 * SHIP - King of Red Lions spawn points.
-* SOND - ??? (Presumed ambient sound info?)
-* STAG - Room Properties
+* SOND - Ambient Sound Settings
+* STAG - Worldspace Properties
 * TGDR - Doors
 * TRES - Treasure Chests
 * Virt - Part of Environment Lighting
+* LGTV - Assumed to be an interior light source; shares the same structure as LGHT 
 
 # Chunk Formats
 ###STAG
