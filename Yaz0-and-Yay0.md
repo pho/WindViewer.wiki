@@ -15,9 +15,9 @@ The upper nibble of the first byte (a) contains the information you need to dete
 
 ###Decompression code
 
-//src points to the yaz0 source data (to the "real" source data, not at the header!) 
+_//src points to the yaz0 source data (to the "real" source data, not at the header!) 
 //dst points to a buffer uncompressedSize bytes large (you get uncompressedSize from 
-//the second 4 bytes in the Yaz0 header). 
+//the second 4 bytes in the Yaz0 header). _
  
 void decode(u8* src, u8* dst, int uncompressedSize) 
 { 
