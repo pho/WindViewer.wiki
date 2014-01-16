@@ -14,7 +14,6 @@ _An overview_
 
 *[DZR,DZS: 2DMA]
 (https://github.com/pho/WindViewer/wiki/DZR-DZS-Format:-2DMA)
-
 _Responsible for holding the settings for the map display in the bottom left-hand corner of the screen_
 
 *[DZR,DZS: LGHT and LGTV]
@@ -27,18 +26,15 @@ _A chunk responsible for Link's spawn points_
 
 *[DZR,DZS: RARO and AROB]
 (https://github.com/pho/WindViewer/wiki/DZR-DZS-Format:-RARO-and-AROB)
-
-RARO and AROB are two chunk names for the same function. They are points to which the camera goes to when RCAM or CAMR so needs.
+RARO and AROB are two chunk names for the same function
 
 *[DZR,DZS: RPAT and PATH]
 (https://github.com/pho/WindViewer/wiki/DZR-DZS-Format:-RPAT-and-PATH)
-
 RPAT and PATH are chunks that put RPPN and PPNT entries into groups
 
 *[DZR,DZS: SCLS]
 (https://github.com/pho/WindViewer/wiki/DZR-DZS-Format:-SCLS-(Updated))
-
-SCLS holds the exit data that the engine uses to switch between worldspaces when prompted to do so
+SCLS holds the exit data used to switch between worldspaces when prompted
 
 ###DZR
 *[]
