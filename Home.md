@@ -5,8 +5,11 @@ Welcome to the WindViewer wiki!
 There's not much here yet (we're too busy changing bytes to write stuff!) but head on over to the Pages tab (until we get a better index) to see what we have written down.
 
 ##Program Usage:##
+
 [Placeholder for Controls Information]
-Camera Modifiers: Space increases speed, Shift slows it.
+
+Camera Modifiers: Space increases speed, Shift slows it. Ctrl fixes the depth (2d movement).
+
 Saving Capabilities: Limited, In Progress.
 
 
