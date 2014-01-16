@@ -1,4 +1,4 @@
-_Note: I couldn't get the code button to work correctly so I had to do "order list"_
+_Note: I couldn't get the code button to work correctly so I had to do "order list," but that's okay because it doesn't copy the numbers specifying what line of code you're on._
 
 ##Yaz0
 
