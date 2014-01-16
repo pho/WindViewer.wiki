@@ -26,43 +26,43 @@ _A chunk responsible for Link's spawn points_
 
 * [DZR,DZS: RARO and AROB]
 (https://github.com/pho/WindViewer/wiki/DZR-DZS-Format:-RARO-and-AROB)
-RARO and AROB are two chunk names for the same function
+_are two chunk names for the same function_
 
 * [DZR,DZS: RPAT and PATH]
 (https://github.com/pho/WindViewer/wiki/DZR-DZS-Format:-RPAT-and-PATH)
-RPAT and PATH are chunks that put RPPN and PPNT entries into groups
+_are chunks that put RPPN and PPNT entries into groups_
 
 * [DZR,DZS: SCLS]
 (https://github.com/pho/WindViewer/wiki/DZR-DZS-Format:-SCLS-(Updated))
-SCLS holds the exit data used to switch between worldspaces when prompted
+_holds the exit data used to switch between worldspaces when prompted_
 
 ###DZR
 * [FILI]
 (https://github.com/pho/WindViewer/wiki/DZR-Format:-FILI)
-_FILI describes misc. data that applies only to the room it is found in_
+_describes misc. data that applies only to the room it is found in_
 
 * [SOND]
 (https://github.com/pho/WindViewer/wiki/DZR-Format:-SOND)
-_SOND serves as a source for ambient noises not found in the current location's music_
+_serves as a source for ambient noises not found in the current location's music_
 
 * [DMAP]
 (https://github.com/pho/WindViewer/wiki/DZS-Format:-DMAP)
-_DMAP holds some basic settings for the dungeon maps that you can view in dungeons by pressing up on the D-Pad._
+_holds some basic settings for the dungeon maps that you can view in dungeons by pressing up on the D-Pad._
 
 * [EnvR, Colo, Pale, and Virt Chunks]
 (https://github.com/pho/WindViewer/wiki/DZS-Format:-EnvR,-Colo,-Pale,-and-Virt-Chunks-(Elaborated))
 
 * [FLOR]
 (https://github.com/pho/WindViewer/wiki/DZS-Format:-FLOR)
-_FLOR defines the floors that appear in a dungeon map, and what rooms are included in one._
+_defines the floors that appear in a dungeon map, and what rooms are included in one._
 
 * [MECO and MEMA]
 (https://github.com/pho/WindViewer/wiki/DZS-Format:-MECO-and-MEMA)
-_MECO and MEMA deal with how the engine allocates data_
+_deal with how the engine allocates data_
 
 * [RCAM and CAMR]
 (https://github.com/pho/WindViewer/wiki/DZS-Format:-RCAM-and-CAMR)
-_RCAM and CAMR carry the same data, and the reason for the differing names is unknown._
+_carry the same data, and the reason for the differing names is unknown._
 
 * [RTBL]
 (https://github.com/pho/WindViewer/wiki/DZS-Format:-RTBL)
@@ -70,7 +70,7 @@ _defines what rooms are loaded into memory along with the one Link is currently 
 
 * [STAG]
 (https://github.com/pho/WindViewer/wiki/DZS-Format:-STAG)
-_STAG holds some misc. information about a worldspace_
+_holds some misc. information about a worldspace_
 
 ###DZB
 * [Collision format]
