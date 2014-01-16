@@ -15,7 +15,7 @@ The upper nibble of the first byte (a) contains the information you need to dete
 
 ###Decompression code
 
-_//src points to the yaz0 source data (to the "real" source data, not at the header!) 
+//src points to the yaz0 source data (to the "real" source data, not at the header!) 
 //dst points to a buffer uncompressedSize bytes large (you get uncompressedSize from 
 //the second 4 bytes in the Yaz0 header). 
  
@@ -68,7 +68,7 @@ u8 currCodeByte;
         currCodeByte < <= 1; 
         validBitCount-=1;  
     } 
-} _
+}
 
 ##Yay0
 
@@ -82,7 +82,7 @@ u8 currCodeByte;
 
 ###Decompression code
 
-_void Decode(void *s, void *d) 
+void Decode(void *s, void *d) 
 { 
 u32 i, j, k; 
 u32 p, q; 
@@ -140,4 +140,4 @@ u32 cnt;
         r22 < <= 1; 
         cnt--; 
     } while(q < i); 
-} _
+}
