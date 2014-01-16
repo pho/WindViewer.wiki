@@ -19,56 +19,56 @@ _//src points to the yaz0 source data (to the "real" source data, not at the hea
 //dst points to a buffer uncompressedSize bytes large (you get uncompressedSize from 
 //the second 4 bytes in the Yaz0 header). _
  
-void decode(u8* src, u8* dst, int uncompressedSize) 
-{ 
-int srcPlace = 0, dstPlace = 0; //current read/write positions 
-u32 validBitCount = 0; //number of valid bits left in "code" byte 
-u8 currCodeByte; 
-    while(dstPlace < uncompressedSize) 
-    { 
-        //read new "code" byte if the current one is used up 
-        if(validBitCount == 0) 
-        { 
-            currCodeByte = src[srcPlace]; 
-            ++srcPlace; 
-            validBitCount = 8; 
-        } 
-        if((currCodeByte & 0x80) != 0) 
-        { 
-            //straight copy 
-            dst[dstPlace] = src[srcPlace]; 
-            dstPlace++; 
-            srcPlace++; 
-        } 
-        else 
-        { 
-            //RLE part 
-            u8 byte1 = src[srcPlace]; 
-            u8 byte2 = src[srcPlace + 1]; 
-            srcPlace += 2; 
-            u32 dist = ((byte1 & 0xF) < < 8) - byte2; 
-            u32 copySource = dstPlace - (dist + 1); 
-            u32 numBytes = byte1 > > 4; 
-            if(numBytes == 0) 
-            { 
-                numBytes = src[srcPlace] + 0x12; 
-                srcPlace++; 
-            } 
-            else 
-                numBytes += 2; 
-            //copy run 
-            for(int i = 0; i < numBytes; ++i) 
-            { 
-                dst[dstPlace] = dst[copySource]; 
-                copySource++; 
-                dstPlace++; 
-            } 
-        } 
-        //use next bit from "code" byte 
-        currCodeByte < <= 1; 
-        validBitCount-=1;  
-    } 
-}
+1. void decode(u8* src, u8* dst, int uncompressedSize) 
+2. { 
+3. int srcPlace = 0, dstPlace = 0; //current read/write positions 
+4. u32 validBitCount = 0; //number of valid bits left in "code" byte 
+5. u8 currCodeByte; 
+6.     while(dstPlace < uncompressedSize) 
+7.     { 
+8.         //read new "code" byte if the current one is used up 
+9.         if(validBitCount == 0) 
+10.         { 
+11.             currCodeByte = src[srcPlace]; 
+12.             ++srcPlace; 
+13.             validBitCount = 8; 
+14.         } 
+15.         if((currCodeByte & 0x80) != 0) 
+16.         { 
+17.             //straight copy 
+18.             dst[dstPlace] = src[srcPlace]; 
+19.             dstPlace++; 
+20.             srcPlace++; 
+21.         } 
+22.         else 
+23.         { 
+24.             //RLE part 
+25.             u8 byte1 = src[srcPlace]; 
+26.             u8 byte2 = src[srcPlace + 1]; 
+27.             srcPlace += 2; 
+28.             u32 dist = ((byte1 & 0xF) < < 8) - byte2; 
+29.             u32 copySource = dstPlace - (dist + 1); 
+30.             u32 numBytes = byte1 > > 4; 
+31.             if(numBytes == 0) 
+32.             { 
+33.                 numBytes = src[srcPlace] + 0x12; 
+34.                 srcPlace++; 
+35.             } 
+36.             else 
+37.                 numBytes += 2; 
+38.             //copy run 
+39.             for(int i = 0; i < numBytes; ++i) 
+40.             { 
+41.                 dst[dstPlace] = dst[copySource]; 
+42.                 copySource++; 
+43.                 dstPlace++; 
+44.             } 
+45.         } 
+46.         //use next bit from "code" byte 
+47.         currCodeByte < <= 1; 
+48.         validBitCount-=1;  
+49.     } 
+50. }
 
 ##Yay0
 
