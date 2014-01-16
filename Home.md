@@ -5,28 +5,42 @@ Welcome to the WindViewer wiki!
 There's not much here yet (we're too busy changing bytes to write stuff!) but head on over to the Pages tab (until we get a better index) to see what we have written down.
 
 What we've got here now:
+
 ##DZS and DZR File Formats
+
 * [An overview of the DZR and DZS file formats]
 (https://github.com/pho/WindViewer/wiki/DZR-and-DZS-File-Format-(Overview))
+
 _An overview_
+
 *[DZR,DZS: 2DMA]
 (https://github.com/pho/WindViewer/wiki/DZR-DZS-Format:-2DMA)
+
 _Responsible for holding the settings for the map display in the bottom left-hand corner of the screen_
+
 *[DZR,DZS: LGHT and LGTV]
 (https://github.com/pho/WindViewer/wiki/DZR-DZS-Format:-LGHT-and-LGTV)
 _Used for an interior light source_
+
 *[DZR,DZS: PLYR]
 (https://github.com/pho/WindViewer/wiki/DZR-DZS-Format:-PLYR)
 _A chunk responsible for Link's spawn points_
+
 *[DZR,DZS: RARO and AROB]
 (https://github.com/pho/WindViewer/wiki/DZR-DZS-Format:-RARO-and-AROB)
+
 RARO and AROB are two chunk names for the same function. They are points to which the camera goes to when RCAM or CAMR so needs.
+
 *[DZR,DZS: RPAT and PATH]
 (https://github.com/pho/WindViewer/wiki/DZR-DZS-Format:-RPAT-and-PATH)
+
 RPAT and PATH are chunks that put RPPN and PPNT entries into groups
+
 *[DZR,DZS: SCLS]
 (https://github.com/pho/WindViewer/wiki/DZR-DZS-Format:-SCLS-(Updated))
+
 SCLS holds the exit data that the engine uses to switch between worldspaces when prompted to do so
+
 ###DZR
 *[]
 ()
