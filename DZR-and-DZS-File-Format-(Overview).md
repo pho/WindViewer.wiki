@@ -49,11 +49,16 @@ Known List of Chunks:
 Room Properties
 
 Stage Format - (0x14/20 Bytes in Length)
-* 0x0: Unknown (0x9/9 Bytes in Length) - Always "3F 80 00 00 48 1C 40 00 00"
-* 0x9: Key Counter Display (Short)
-* 0xB: Unknown (Short)
-* 0xD: Weapon Usage (Short)
-* 0xF: Unknown (0x5/5 Bytes in Length)
+* 0x00 float depthMin;
+* 0x04 float depthMax;
+* 0x08 int16 keyCounterDisplay; //has different values. For different settings?
+* 0x0A int16 loadedParticleBank; //particle bank to load for the worldspace. Method of IDing a certain   particle bank is currently unknown.
+* 0x0C int16 itemUsageAndMinimap; //items Link can use, what color the mini-map's background is
+* 0x0E int8 padding;
+* 0x0F int8 unknown1;
+* 0x10 int8 unknown2; //RGB data? Nothing seems to change when these are changed
+* 0x11 int8 unknown3;
+* 0x12 int16 drawRange;
 
 ###RTBL
 Unfinished. See [the RTBL Wiki Entry for the most up to date information.](https://github.com/pho/WindViewer/wiki/RTBL)
