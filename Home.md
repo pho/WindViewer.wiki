@@ -96,6 +96,8 @@ _holds some misc. information about a worldspace_
 * [WindViewer, Archives and you]
 (https://github.com/pho/WindViewer/wiki/WindViewer,-Archives,-and-You)
 
+* [Yaz0 and Yay0 file compressions]
+(https://github.com/pho/WindViewer/wiki/Yaz0-and-Yay0)
 
 ##What can you do to help?
 Grab a file format and figure out what any bit of it does! Or merge information in from other sources on the web (ie: Zelda GCN Wiki, The Cutting Room Floor, The-GCN, etc!)
