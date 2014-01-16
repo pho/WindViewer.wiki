@@ -4,6 +4,13 @@ Welcome to the WindViewer wiki!
 
 There's not much here yet (we're too busy changing bytes to write stuff!) but head on over to the Pages tab (until we get a better index) to see what we have written down.
 
+##Program Usage:##
+[Placeholder for Controls Information]
+Camera Modifiers: Space increases speed, Shift slows it.
+Saving Capabilities: Limited, In Progress.
+
+
+
 What we've got here now:
 
 ##DZS and DZR File Formats
