@@ -19,7 +19,7 @@ What we've got here now:
 ##DZS and DZR File Formats
 
 * [An overview of the DZR and DZS file formats]
-(https://github.com/pho/WindViewer/wiki/DZR-and-DZS-File-Format-(Overview) )
+(https://github.com/pho/WindViewer/wiki/DZR-and-DZS-File-Format-(Overview\) )
 _An overview_
 
 * [DZR,DZS: 2DMA]
@@ -43,7 +43,7 @@ _are two chunk names for the same function_
 _are chunks that put RPPN and PPNT entries into groups_
 
 * [DZR,DZS: SCLS]
-(https://github.com/pho/WindViewer/wiki/DZR-DZS-Format:-SCLS-(Updated))
+(https://github.com/pho/WindViewer/wiki/DZR-DZS-Format:-SCLS-(Updated\))
 _holds the exit data used to switch between worldspaces when prompted_
 
 ###DZR
@@ -60,7 +60,7 @@ _serves as a source for ambient noises not found in the current location's music
 _holds some basic settings for the dungeon maps that you can view in dungeons by pressing up on the D-Pad._
 
 * [EnvR, Colo, Pale, and Virt Chunks]
-(https://github.com/pho/WindViewer/wiki/DZS-Format:-EnvR,-Colo,-Pale,-and-Virt-Chunks-(Elaborated))
+(https://github.com/pho/WindViewer/wiki/DZS-Format:-EnvR,-Colo,-Pale,-and-Virt-Chunks-(Elaborated\))
 
 * [FLOR]
 (https://github.com/pho/WindViewer/wiki/DZS-Format:-FLOR)
@@ -84,9 +84,7 @@ _holds some misc. information about a worldspace_
 
 ###DZB
 * [Collision format]
-(https://github.com/pho/WindViewer/wiki/DZB-File-Format-(Collision))
-
-_**Note:** Three or four links are broken without the ) on the end. The syntax of this wiki ends with ) for links and causes that issue. I've been drinking, so maybe someone will come along in the morning and clean this for me._
+(https://github.com/pho/WindViewer/wiki/DZB-File-Format-(Collision\))
 
 ##What can you do to help?
 Grab a file format and figure out what any bit of it does! Or merge information in from other sources on the web (ie: Zelda GCN Wiki, The Cutting Room Floor, The-GCN, etc!)
