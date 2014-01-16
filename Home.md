@@ -9,8 +9,7 @@ What we've got here now:
 ##DZS and DZR File Formats
 
 * [An overview of the DZR and DZS file formats]
-(https://github.com/pho/WindViewer/wiki/DZR-and-DZS-File-Format-(Overview))
-
+(https://github.com/pho/WindViewer/wiki/DZR-and-DZS-File-Format-(Overview) )
 _An overview_
 
 *[DZR,DZS: 2DMA]
