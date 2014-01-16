@@ -1,3 +1,5 @@
+_Note: I couldn't get the code button to work correctly so I had to do "order list"_
+
 ##Yaz0
 
 **Yaz0 is a hybrid of RLE compression. (ShizZie says: "This is somewhat misleading. Run length encoding is only compression on a character-to-character basis, i.e. aaabbbbcccccc encodes to a2b3c5. Yaz0 compresses string-to-string, so it's more like LZMA."**
@@ -82,62 +84,62 @@ _//src points to the yaz0 source data (to the "real" source data, not at the hea
 
 ###Decompression code
 
-void Decode(void *s, void *d) 
-{ 
-u32 i, j, k; 
-u32 p, q; 
-u32 cnt; 
-    i = r21 = *(u32 *)(s + 4); // size of decoded data 
-    j = r29 = *(u32 *)(s + 8); // link table 
-    k = r23 = *(u32 *)(s + 12); // byte chunks and count modifiers 
-    q = r31 = 0; // current offset in dest buffer 
-    cnt = r28 = 0; // mask bit counter 
-    p = r24 = 16; // current offset in mask table 
-    do 
-    { 
-        // if all bits are done, get next mask 
-        if(cnt == 0) 
-        { 
-            // read word from mask data block 
-            r22 = *(u32 *)(s + p); 
-            p += 4; 
-            cnt = 32; // bit counter 
-        } 
-        // if next bit is set, chunk is non-linked 
-        if(r22 & 0x80000000) 
-        { 
-            // get next byte 
-            *(u8 *)(d + q) = *(u8 *)(s + k); 
-            k++; q++; 
-        } 
-        // do copy, otherwise 
-        else 
-        { 
-            // read 16-bit from link table 
-            r26 = *(u16 *)(s + j); 
-            j += 2; 
-            // 'offset' 
-            r25 = q - (r26 & 0xfff); 
-            // 'count' 
-            r30 = r26 > > 12; 
-            if(r30 == 0) 
-            { 
-                // get 'count' modifier 
-                r5 = *(u8 *)(s + k); 
-                k++; 
-                r30 = r5 + 18; 
-            } 
-            else r30 += 2; 
-            // do block copy 
-            r5 = d + r25; 
-            for(i=0; i<r30; i++) 
-            { 
-                *(u8 *)(d + q) = *(u8 *)(r5 - 1); 
-                q++; r5++; 
-            } 
-        } 
-        // next bit in mask 
-        r22 < <= 1; 
-        cnt--; 
-    } while(q < i); 
-}
+1. void Decode(void *s, void *d) 
+2. { 
+3. u32 i, j, k; 
+4. u32 p, q; 
+5. u32 cnt; 
+6.     i = r21 = *(u32 *)(s + 4); // size of decoded data 
+7.     j = r29 = *(u32 *)(s + 8); // link table 
+8.     k = r23 = *(u32 *)(s + 12); // byte chunks and count modifiers 
+9.     q = r31 = 0; // current offset in dest buffer 
+10.     cnt = r28 = 0; // mask bit counter 
+11.     p = r24 = 16; // current offset in mask table 
+12.     do 
+13.     { 
+14.         // if all bits are done, get next mask 
+15.         if(cnt == 0) 
+16.         { 
+17.             // read word from mask data block 
+18.             r22 = *(u32 *)(s + p); 
+19.             p += 4; 
+20.             cnt = 32; // bit counter 
+21.         } 
+22.         // if next bit is set, chunk is non-linked 
+23.         if(r22 & 0x80000000) 
+24.         { 
+25.             // get next byte 
+26.             *(u8 *)(d + q) = *(u8 *)(s + k); 
+27.             k++; q++; 
+28.         } 
+29.         // do copy, otherwise 
+30.         else 
+31.         { 
+32.             // read 16-bit from link table 
+33.             r26 = *(u16 *)(s + j); 
+34.             j += 2; 
+35.             // 'offset' 
+36.             r25 = q - (r26 & 0xfff); 
+37.             // 'count' 
+38.             r30 = r26 > > 12; 
+39.             if(r30 == 0) 
+40.             { 
+41.                 // get 'count' modifier 
+42.                 r5 = *(u8 *)(s + k); 
+43.                 k++; 
+44.                 r30 = r5 + 18; 
+45.             } 
+46.             else r30 += 2; 
+47.             // do block copy 
+48.             r5 = d + r25; 
+49.             for(i=0; i<r30; i++) 
+50.             { 
+51.                 *(u8 *)(d + q) = *(u8 *)(r5 - 1); 
+52.                 q++; r5++; 
+53.             } 
+54.         } 
+55.         // next bit in mask 
+56.         r22 < <= 1; 
+57.         cnt--; 
+58.     } while(q < i); 
+59. }
