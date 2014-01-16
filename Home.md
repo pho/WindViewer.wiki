@@ -41,5 +41,40 @@ SCLS holds the exit data used to switch between worldspaces when prompted
 (https://github.com/pho/WindViewer/wiki/DZR-Format:-FILI)
 _FILI describes misc. data that applies only to the room it is found in_
 
+* [SOND]
+(https://github.com/pho/WindViewer/wiki/DZR-Format:-SOND)
+_SOND serves as a source for ambient noises not found in the current location's music_
+
+* [DMAP]
+(https://github.com/pho/WindViewer/wiki/DZS-Format:-DMAP)
+_DMAP holds some basic settings for the dungeon maps that you can view in dungeons by pressing up on the D-Pad._
+
+* [EnvR, Colo, Pale, and Virt Chunks]
+(https://github.com/pho/WindViewer/wiki/DZS-Format:-EnvR,-Colo,-Pale,-and-Virt-Chunks-(Elaborated))
+
+* [FLOR]
+(https://github.com/pho/WindViewer/wiki/DZS-Format:-FLOR)
+_FLOR defines the floors that appear in a dungeon map, and what rooms are included in one._
+
+* [MECO and MEMA]
+(https://github.com/pho/WindViewer/wiki/DZS-Format:-MECO-and-MEMA)
+_MECO and MEMA deal with how the engine allocates data_
+
+* [RCAM and CAMR]
+(https://github.com/pho/WindViewer/wiki/DZS-Format:-RCAM-and-CAMR)
+_RCAM and CAMR carry the same data, and the reason for the differing names is unknown._
+
+* [RTBL]
+(https://github.com/pho/WindViewer/wiki/DZS-Format:-RTBL)
+_defines what rooms are loaded into memory along with the one Link is currently in_
+
+* [STAG]
+(https://github.com/pho/WindViewer/wiki/DZS-Format:-STAG)
+_STAG holds some misc. information about a worldspace_
+
+###DZB
+* [Collision format]
+(https://github.com/pho/WindViewer/wiki/DZB-File-Format-(Collision))
+
 ##What can you do to help?
 Grab a file format and figure out what any bit of it does! Or merge information in from other sources on the web (ie: Zelda GCN Wiki, The Cutting Room Floor, The-GCN, etc!)
