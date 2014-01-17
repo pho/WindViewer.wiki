@@ -47,8 +47,8 @@ Known List of Chunks:
 # Chunk Formats
 ###STAG
 Room Properties
+(0x14/20 Bytes in Length)
 
-Stage Format - (0x14/20 Bytes in Length)
 * 0x00 float depthMin;
 * 0x04 float depthMax;
 * 0x08 int16 keyCounterDisplay; //has different values. For different settings?
@@ -64,7 +64,9 @@ Stage Format - (0x14/20 Bytes in Length)
 Unfinished. See [the RTBL Wiki Entry for the most up to date information.](https://github.com/pho/WindViewer/wiki/RTBL)
 
 ###SCLS
-Exit List - (0xC/12 Bytes in Length)
+Exit List
+(0xC/12 Bytes in Length)
+
 * 0x0: Folder of Destination Map in ASCII (0x8/8 bytes) (ie: "kaze")
 * 0x8: Spawn Point # (byte)
 * 0x9: Room Number (in hex?) (byte)
@@ -72,16 +74,21 @@ Exit List - (0xC/12 Bytes in Length)
 * 0xB: Padding? 0xFF
 
 ###ACTR
-Actor Format - (0x20/32 Bytes in Length)
-* 0x0: Tag - ASCII (0x8/8 bytes) 
-* 0x8: Parameters (UInt32)
-* 0xC: X Pos (Float)
-* 0x10: Y Pos (Float)
-* 0x14: Z Pos (Float)
-* 0x18: X Rot (Short)
-* 0x1A: Y Rot (Short)
-* 0x1C: Z Rot (Short)
-* 0x1E: Unknown (Short) - Seems to be Padding, 0xFFFF
+Actor definitions
+(0x20/32 Bytes in Length)
+
+* 0x00: string Name //0x8/8 bytes total space 
+* 0x08: int8 unknown1;
+* 0x09: int8 rpatIndex;
+* 0x0A: int8 unknown2;
+* 0x0B: int8 behaviorType;
+* 0x0C: float xPos
+* 0x10: float yPos
+* 0x14: float zPos
+* 0x18: float xRot
+* 0x1A: float yRot
+* 0x1C: float zRot
+* 0x1E: int16 enemyNumber; //Purpose unknown. Enemies are given a number here based on their position in the actor list
 
 PLYR Chunks and TRES (Treasure) Chunks appear to be similar. 
 
