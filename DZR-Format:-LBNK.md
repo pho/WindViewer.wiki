@@ -1,0 +1,1 @@
+LBNK probably stands for Left BlaNK, and is typically a set of all null values, except for once in a blue moon when there is an odd byte mixed in. They are 0xC/12 dec bytes long.
