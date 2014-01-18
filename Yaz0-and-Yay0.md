@@ -1,5 +1,3 @@
-_Note: I couldn't get the code button to work correctly so I had to do "order list," but that's okay because it doesn't copy the numbers specifying what line of code you're on._
-
 ##Yaz0
 
 **Yaz0 is a hybrid of RLE compression. (ShizZie says: "This is somewhat misleading. Run length encoding is only compression on a character-to-character basis, i.e. aaabbbbcccccc encodes to a2b3c5. Yaz0 compresses string-to-string, so it's more like LZMA."**
