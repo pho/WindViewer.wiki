@@ -3,6 +3,8 @@
 ##Overview##
 Lighting consists of four separate parts. The **EnvR** section contains indexes into the Colo section for different lighting effects. The **Colo** section contains indexes into the Pale section for different times of day. The **Pale** section contains the actual color values used by the game. The **Virt** section (which is indexed by Pale) points to Skybox color settings.
 
+**It is important to note that the "Save" button works differently than expected!** Pressing "Save" will only overwrite the EnvR, Colo, Pale and Virt chunks in their respective ZArchive that exists in Wind Viewer's memory. It is not until you save this archive (via File->Save All) that these changes are actually written to disk!
+
 ###EnvR###
 There are two modes here, called A and B. The default color settings used are A but some maps have values stored in mode B. The usage of mode B is unknown at the moment.
 
