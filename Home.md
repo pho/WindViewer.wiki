@@ -1,7 +1,7 @@
 Welcome to the WindViewer wiki!
 
-[Common Terms](https://github.com/pho/WindViewer/wiki/Terms-to-Know)
-[File Format List](https://github.com/pho/WindViewer/wiki/Wind-Waker-File-Format-List)
+* [Common Terms](https://github.com/pho/WindViewer/wiki/Terms-to-Know)
+* [File Format List](https://github.com/pho/WindViewer/wiki/Wind-Waker-File-Format-List)
 
 There's not much here yet (we're too busy changing bytes to write stuff!) but head on over to the Pages tab (until we get a better index) to see what we have written down.
 
