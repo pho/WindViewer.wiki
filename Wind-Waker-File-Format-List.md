@@ -2,11 +2,12 @@ The following is a list of known extensions used by Wind Waker Maps and what typ
 
 * *.bmd - This appears to be an older version of their 3D model format.
 * *.bdl - This is the newer version of the 3D model format. Most models use this format.
-* *.bck - ?
-* *.brk - ?
-* *.btk - ?
+* *.bck - Bone Animations
+* *.brk - Texture Alpha Animation
+* *.btk - Texture Animation
+* *.btp - Texture Animation (for Faces)
 * *.dzb - "Zelda Butsukaru Data" - This is Wind Waker's collision format used for maps. (Butsukaru being Romaji for "To bump into, to collide with."
 * *.dzr - "Zelda Room Data" - Entity Information for Rooms
 * *.dzs - "Zelda Stage Data" - Entity Information for Stages
 * *.dat - Event data for Stages(?)
-* *.bti - ? (Is in dat folders usually, though also in tex folders)
+* *.bti - 2D Texture Format
