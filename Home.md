@@ -1,17 +1,18 @@
 Welcome to the WindViewer wiki!
 
-[Please read this first so everyone can be on the same page.](https://github.com/pho/WindViewer/wiki/Terms-to-Know) (Common Terms) <br>
+[Common Terms](https://github.com/pho/WindViewer/wiki/Terms-to-Know)
+[File Format List](https://github.com/pho/WindViewer/wiki/Wind-Waker-File-Format-List)
 
 There's not much here yet (we're too busy changing bytes to write stuff!) but head on over to the Pages tab (until we get a better index) to see what we have written down.
 
 ##Program Usage:##
-
-[Placeholder for Controls Information]
-
 Camera Modifiers: Space increases speed, Shift slows it. Ctrl fixes the depth (2d movement).
-
 Saving Capabilities: Limited, In Progress.
 
+###Wind Viewer Editor Documentation###
+This section includes documentation for Wind Viewer specific topics. This is not documentation of Wind Waker formats but more of a "How To" guide for using different parts of Wind Viewer.
+
+* [Environment Lighting Editor](https://github.com/pho/WindViewer/wiki/Editor---Environment-Lighting)
 
 
 What we've got here now:
