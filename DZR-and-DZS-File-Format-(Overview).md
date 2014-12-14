@@ -172,7 +172,7 @@ Tres Format - (1C/28 Bytes in Length)
 * 0x13: Z Pos (float) 
 * 0x17: Unknown (short)
 * 0x19: Rotation on Y Axis (short)
-* 0x1B: Chest Contents (Rupees, Hookshot, etc.) (Byte)
+* 0x1B: Chest Contents (Rupees, Hookshot, Power bracelets, etc.) (Byte)
 
 
 ###2DMA###
