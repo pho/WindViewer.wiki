@@ -40,6 +40,7 @@ Known List of Chunks:
 * SOND - Ambient Sound Settings
 * STAG - Worldspace Properties
 * TGDR - Doors
+* TGOB - Temporary Objects (eg: Dragon Roost Cavern staircase)
 * TRES - Treasure Chests
 * Virt - Part of Environment Lighting
 * LGTV - Assumed to be an interior light source; shares the same structure as LGHT 
